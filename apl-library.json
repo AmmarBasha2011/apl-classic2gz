@@ -3,7 +3,7 @@
  "package": "classic2gz",
  "version": "1.0.0",
  "title": "مكتبة classic2gz للغة APL",
- "description": "مكتبة classic2gz للغة APL. كلمات عربية للغة APL تلف حزمة classic2gz.",
+ "description": "ترحيل حزم محاكاة ROS 2 من Gazebo Classic بأسماء عربية: فحص الجسور وتوليد بدائلها.",
  "entry": "classic2gz_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
